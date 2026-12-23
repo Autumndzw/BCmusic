@@ -5,12 +5,12 @@
 \
 下面的链接是歌单，一行名字一行链接，复制粘贴\
 \
-\I Really Want to Stay at Your House
-\https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/I Really Want to Stay at Your House.mp3\
-\departures
-\https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/departures.mp3\
-\猫尾草
-\https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/猫尾草.mp3\
+<br>I Really Want to Stay at Your House<br>
+<br>https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/I Really Want to Stay at Your House.mp3<br>
+<br>departures<br>
+<br>https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/departures.mp3<br>
+<br>猫尾草<br>
+<br>https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/猫尾草.mp3<br>
 花之塔\
 https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/花之塔.mp3\
 WA DA DA\
