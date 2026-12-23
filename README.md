@@ -1,10 +1,10 @@
 # BCmusic
-1）liko里面找到然后安装“liko聊天室音乐控制器“
-2）聊天室输入/cmc show  打开控制器，选择"IMPORT ”
-3）粘贴下面歌单链接，之后双击音乐即可播放
-
-下面的链接是歌单，一行名字一行链接，复制粘贴
-
+1）liko里面找到然后安装“liko聊天室音乐控制器“\
+2）聊天室输入/cmc show  打开控制器，选择"IMPORT ”\
+3）粘贴下面歌单链接，之后双击音乐即可播放\
+\\
+下面的链接是歌单，一行名字一行链接，复制粘贴\
+\\
 I Really Want to Stay at Your House\
 https://cdn.jsdelivr.net/gh/nimo114514/BCmusic@main/I Really Want to Stay at Your House.mp3\
 departures\
